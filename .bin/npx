@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/c/Users/12939/AppData/Local/Programs/kimi-desktop/resources/resources/runtime/npx.cmd" "$@"
